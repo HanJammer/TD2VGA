@@ -1,0 +1,796 @@
+{
+ "files": {
+  "cars/camo.anim.shp": [
+   "muscle",
+   "80a6489b5b9fa7d8698c6d4d1d0ff7b1008f7db5"
+  ],
+  "cars/camo.gas.p": [
+   "muscle",
+   "894cd22cb4f5f5d70c04360aaf6ce3bc14a61898"
+  ],
+  "cars/camo.rear": [
+   "muscle",
+   "df76ebf9e775b2fc530b54ce9659bff8d8849535"
+  ],
+  "cars/camo.sideview.shp": [
+   "muscle",
+   "62a7dde1bb2bf5d5df40fc3fe0053f27b04f4700"
+  ],
+  "cars/camo.ss": [
+   "muscle",
+   "4f21f3cf6b7b416d58c316664b8db8dbc0a51fbb"
+  ],
+  "cars/camo.st.p": [
+   "muscle",
+   "a2c43bec8aa4271a78c868e74382c277879ee6e6"
+  ],
+  "cars/camodash": [
+   "muscle",
+   "502014404d78465bb3f93f2979b835c7bb5bfad8"
+  ],
+  "cars/camodash.shp": [
+   "muscle",
+   "3de5e14c91a1e5bc2d3d98db3fbf89c9e97f7056"
+  ],
+  "cars/camoengine": [
+   "muscle",
+   "c49a717a2a4bf4410d1c34f63dd8dc1745f268ee"
+  ],
+  "cars/camoroad.shp": [
+   "muscle",
+   "0933ba3ad1a103e4b4f9ec6b32cdfa69cfb3d0a5"
+  ],
+  "cars/coun.anim.shp": [
+   "supercars",
+   "d6642bd8fb9477fe04811b9cf6d96c5663ec77e0"
+  ],
+  "cars/coun.gas.p": [
+   "supercars",
+   "10d7f7b33bd56871065f17d977614cd9c2c31e4b"
+  ],
+  "cars/coun.rear": [
+   "supercars",
+   "00dfd674ca9ddcac6cae38159aa75f8ecef0db59"
+  ],
+  "cars/coun.sb": [
+   "supercars",
+   "fc49ab104a2a29f2b304acf9356dae82fef079fe"
+  ],
+  "cars/coun.sideview.shp": [
+   "supercars",
+   "0bb59e9daf7f490bab90c8b912e4f5dff263b210"
+  ],
+  "cars/coun.ss": [
+   "supercars",
+   "1cca16d3b755c9c982e16b41b3b90468f29ab1b2"
+  ],
+  "cars/coun.st.p": [
+   "supercars",
+   "a6a96ec1650ef292c79098135e8a43a2a0b6776c"
+  ],
+  "cars/coundash": [
+   "supercars",
+   "ea3d086db8b6549678410a4320f7197cb9d76747"
+  ],
+  "cars/coundash.shp": [
+   "supercars",
+   "fa503c9175fad9126e3461a3d5702c8faceb71fe"
+  ],
+  "cars/counengine": [
+   "supercars",
+   "03293a83aeab4f7c5677038059f63c78f191f380"
+  ],
+  "cars/counroad.shp": [
+   "supercars",
+   "e0f26e89f012a3fff4b22bc263b707fe25958b7e"
+  ],
+  "cars/dodge.anim.shp": [
+   "muscle",
+   "3e523a1bb3cfbf39190391f079bf054ca9af938b"
+  ],
+  "cars/dodge.gas.p": [
+   "muscle",
+   "0bf090151d46268fad917a575998c994d44742bb"
+  ],
+  "cars/dodge.rear": [
+   "muscle",
+   "bca3dd332783abe682197d60d99a3c454d560eef"
+  ],
+  "cars/dodge.sideview.shp": [
+   "muscle",
+   "a09eaacd1605ff4a11925fdf18277e5bc0b63990"
+  ],
+  "cars/dodge.ss": [
+   "muscle",
+   "4f21f3cf6b7b416d58c316664b8db8dbc0a51fbb"
+  ],
+  "cars/dodge.st.p": [
+   "muscle",
+   "9e531510bbe1e870af75a1785a97f66656ff0352"
+  ],
+  "cars/dodgedash": [
+   "muscle",
+   "f4472d0aa429808b42a1e0385e889ee0b3d369f8"
+  ],
+  "cars/dodgedash.shp": [
+   "muscle",
+   "59cc7118f3742f2d749f9509186053406f24a56c"
+  ],
+  "cars/dodgeengine": [
+   "muscle",
+   "c49a717a2a4bf4410d1c34f63dd8dc1745f268ee"
+  ],
+  "cars/dodgeroad.shp": [
+   "muscle",
+   "0f9f202477bc79b9959433c45a3d58e40c8e78d1"
+  ],
+  "cars/f40.anim.shp": [
+   "game",
+   "d9b21e7c077a8ec5dca7960e2720335b5242797d"
+  ],
+  "cars/f40.gas.p": [
+   "game",
+   "47e07ac925c5bbd13ed7c8ccd1eebe2b28123704"
+  ],
+  "cars/f40.rear": [
+   "game",
+   "8fc18fe50c2891284b35cca9c1f26a3687bb2db9"
+  ],
+  "cars/f40.sideview.shp": [
+   "game",
+   "1f0e2a0360c9fd6c8e15d90711ddc7e90165fee5"
+  ],
+  "cars/f40.ss": [
+   "game",
+   "4f21f3cf6b7b416d58c316664b8db8dbc0a51fbb"
+  ],
+  "cars/f40.st.p": [
+   "game",
+   "3317e142b671c742ed94337b5940a97118776995"
+  ],
+  "cars/f40dash": [
+   "game",
+   "af6a1795a0d55dfd1c3f5d5a2b9e8ffc56074851"
+  ],
+  "cars/f40dash.shp": [
+   "game",
+   "ed80607f2e0f31228ad91083a8134ba43837c71e"
+  ],
+  "cars/f40engine": [
+   "game",
+   "70c5d0c4c23ede7fd808f46233decd9ca2516d02"
+  ],
+  "cars/f40road.shp": [
+   "game",
+   "aa9f59b65886349b7b2c17a4dfa6d30f910bba66"
+  ],
+  "cars/gt500.anim.shp": [
+   "muscle",
+   "8b17c5f0a56b688520f126679c05df683c09d890"
+  ],
+  "cars/gt500.gas.p": [
+   "muscle",
+   "fb0f60c86edf206fa4d6081e72e39a62c8796e57"
+  ],
+  "cars/gt500.rear": [
+   "muscle",
+   "21c785edd744a2edfa031d2a3ad6531fc50fc16b"
+  ],
+  "cars/gt500.sideview.shp": [
+   "muscle",
+   "9fbde30853ff4df59b19541e44a0ee4d8f4a1068"
+  ],
+  "cars/gt500.ss": [
+   "muscle",
+   "4f21f3cf6b7b416d58c316664b8db8dbc0a51fbb"
+  ],
+  "cars/gt500.st.p": [
+   "muscle",
+   "23122ae4802101817e9e28d4560caeb61a0e938b"
+  ],
+  "cars/gt500dash": [
+   "muscle",
+   "eb49d1b75040f468c0b41fe25f59556ac66fda3b"
+  ],
+  "cars/gt500dash.shp": [
+   "muscle",
+   "82f37cc60c810b391bb95ce2bd6e4295cb4d282c"
+  ],
+  "cars/gt500engine": [
+   "muscle",
+   "c49a717a2a4bf4410d1c34f63dd8dc1745f268ee"
+  ],
+  "cars/gt500road.shp": [
+   "muscle",
+   "f34926c0c67bb8939ef2d3772ff33f7e4c76953b"
+  ],
+  "cars/gto.anim.shp": [
+   "muscle",
+   "6bbc33d33ffeb9434ca43b7396faabd1621be85b"
+  ],
+  "cars/gto.gas.p": [
+   "muscle",
+   "fef349b2d2a665e16e749237771b14bb372085bf"
+  ],
+  "cars/gto.rear": [
+   "muscle",
+   "c83e03e7386eb47f4e2edb2e3bde15bb9e72199c"
+  ],
+  "cars/gto.sideview.shp": [
+   "muscle",
+   "84de1f8da055caf256a0e93c120736875031cb57"
+  ],
+  "cars/gto.ss": [
+   "muscle",
+   "4f21f3cf6b7b416d58c316664b8db8dbc0a51fbb"
+  ],
+  "cars/gto.st.p": [
+   "muscle",
+   "08c5dc9daebef4cfb39964d81a4ac42eb8fc6fe3"
+  ],
+  "cars/gtodash": [
+   "muscle",
+   "8ddad4441e364619f19964763eb7ede81619ffb9"
+  ],
+  "cars/gtodash.shp": [
+   "muscle",
+   "3f68dd4eec477603847d6557e0f086c004a2f271"
+  ],
+  "cars/gtoengine": [
+   "muscle",
+   "c49a717a2a4bf4410d1c34f63dd8dc1745f268ee"
+  ],
+  "cars/gtoroad.shp": [
+   "muscle",
+   "65e5997c29ab991503b4670674f4e790a62f8883"
+  ],
+  "cars/lotu.anim.shp": [
+   "supercars",
+   "f1bb02bdab89ef782db3ea85b8bf4d9a8d58143c"
+  ],
+  "cars/lotu.gas.p": [
+   "supercars",
+   "969d8601ecb56fd197636137430dffa56708c00a"
+  ],
+  "cars/lotu.rear": [
+   "supercars",
+   "cacc1980771fa280c5b67eb60fad7590e6b885c3"
+  ],
+  "cars/lotu.sideview.shp": [
+   "supercars",
+   "71608d7c1319bd3cdb6073d85261d802779050a0"
+  ],
+  "cars/lotu.ss": [
+   "supercars",
+   "4f21f3cf6b7b416d58c316664b8db8dbc0a51fbb"
+  ],
+  "cars/lotu.st.p": [
+   "supercars",
+   "e379358bea22ccaa78e3ac627956be35adb1ddd2"
+  ],
+  "cars/lotudash": [
+   "supercars",
+   "d084f8c66cb4427e12ae167b52bd43a4638f7e59"
+  ],
+  "cars/lotudash.shp": [
+   "supercars",
+   "112fb3020ac8ce4b633554139f6fa918a4a811e1"
+  ],
+  "cars/lotuengine": [
+   "supercars",
+   "70c5d0c4c23ede7fd808f46233decd9ca2516d02"
+  ],
+  "cars/loturoad.shp": [
+   "supercars",
+   "4b137b123d34db144e2ac7d4b03b76f9ca67a7a2"
+  ],
+  "cars/p959.anim.shp": [
+   "game",
+   "6a3bd2aab08e3513073ddd69e53911b0520d2bd1"
+  ],
+  "cars/p959.gas.p": [
+   "game",
+   "727292204297bba21e8edae0e274cf9b7363aea8"
+  ],
+  "cars/p959.rear": [
+   "game",
+   "ab07922852cc99317a8dbf0fd4b35ac7b876102b"
+  ],
+  "cars/p959.sideview.shp": [
+   "game",
+   "518e535ef1bc033bde3f5b8633a9ae50785e7f46"
+  ],
+  "cars/p959.ss": [
+   "game",
+   "4f21f3cf6b7b416d58c316664b8db8dbc0a51fbb"
+  ],
+  "cars/p959.st.p": [
+   "game",
+   "c2d545ec6c66ffdb86331e3cce38424153a6fce8"
+  ],
+  "cars/p959dash": [
+   "game",
+   "01cc6dd62d6276c5d4ad80e0fde60a0ea8f39cfe"
+  ],
+  "cars/p959dash.shp": [
+   "game",
+   "24a858bd6b0aff75769767ee40453ee521765a18"
+  ],
+  "cars/p959engine": [
+   "game",
+   "03293a83aeab4f7c5677038059f63c78f191f380"
+  ],
+  "cars/p959road.shp": [
+   "game",
+   "abaecf8e1d0b09dbb1fd8f2d1a602fc292e54db3"
+  ],
+  "cars/ross.anim.shp": [
+   "supercars",
+   "1f50c8c03478d4c9ea4debb70d6a3aa7cac19d79"
+  ],
+  "cars/ross.gas.p": [
+   "supercars",
+   "6efe4eaf921021249077767652728ea7229d13ba"
+  ],
+  "cars/ross.rear": [
+   "supercars",
+   "fd7c75b3c22f3e16eda87033aaddbdc1fefb7219"
+  ],
+  "cars/ross.sideview.shp": [
+   "supercars",
+   "ae47985a216e57f4506f99fde55230b6d037095b"
+  ],
+  "cars/ross.ss": [
+   "supercars",
+   "4f21f3cf6b7b416d58c316664b8db8dbc0a51fbb"
+  ],
+  "cars/ross.st.p": [
+   "supercars",
+   "0f40889438e1902e7eecf8efec78e55e43e935dd"
+  ],
+  "cars/rossdash": [
+   "supercars",
+   "4d52787bb151f2929ca0c8e796b1690ebd88e2c3"
+  ],
+  "cars/rossdash.shp": [
+   "supercars",
+   "9cd38a22725d395a72a6a70594b1399f756e988e"
+  ],
+  "cars/rossengine": [
+   "supercars",
+   "70c5d0c4c23ede7fd808f46233decd9ca2516d02"
+  ],
+  "cars/rossroad.shp": [
+   "supercars",
+   "561cf4ead354ec5887e96dff7213ca0c57fb7eea"
+  ],
+  "cars/ruf.anim.shp": [
+   "supercars",
+   "3c4443fc4319b5036248973b80e8d59fff4c9a11"
+  ],
+  "cars/ruf.gas.p": [
+   "supercars",
+   "8ba3ca05a40deafa4992cb4c46d9c62473a7bf38"
+  ],
+  "cars/ruf.rear": [
+   "supercars",
+   "6f63830a90d2bbb2e87bee2aa17b6ae48813658c"
+  ],
+  "cars/ruf.sideview.shp": [
+   "supercars",
+   "d167ea63f5917ccb871a5c133d24d7f39f63fa0b"
+  ],
+  "cars/ruf.ss": [
+   "supercars",
+   "4f21f3cf6b7b416d58c316664b8db8dbc0a51fbb"
+  ],
+  "cars/ruf.st.p": [
+   "supercars",
+   "10070648a62dd68d21fdadff2081559099250b85"
+  ],
+  "cars/rufdash": [
+   "supercars",
+   "521e220dc4b58bc27bda64296f27a8b8a466d505"
+  ],
+  "cars/rufdash.shp": [
+   "supercars",
+   "26fffaa1f5109ba11c85bb04b9e39980e6c89b83"
+  ],
+  "cars/rufengine": [
+   "supercars",
+   "03293a83aeab4f7c5677038059f63c78f191f380"
+  ],
+  "cars/rufroad.shp": [
+   "supercars",
+   "9d8872db4ac6795ae79cc1e0b40b3d2ae94c22cb"
+  ],
+  "cars/stingray.anim.shp": [
+   "muscle",
+   "56f16fd696e70438693526c7cc35c655a4768435"
+  ],
+  "cars/stingray.gas.p": [
+   "muscle",
+   "1d23aca765206c2de9040c2c4cf65e9ae617494d"
+  ],
+  "cars/stingray.rear": [
+   "muscle",
+   "20f89f91c1594bba80bed853ffc69574f466d60e"
+  ],
+  "cars/stingray.sideview.shp": [
+   "muscle",
+   "c1247d593062a8cc03d2738f131305166829b37d"
+  ],
+  "cars/stingray.ss": [
+   "muscle",
+   "4f21f3cf6b7b416d58c316664b8db8dbc0a51fbb"
+  ],
+  "cars/stingray.st.p": [
+   "muscle",
+   "704d9e7dd0ca239a6727233f47f01f1437c81fa0"
+  ],
+  "cars/stingraydash": [
+   "muscle",
+   "911f20e55f6e871f53f2f5894e92441943595b12"
+  ],
+  "cars/stingraydash.shp": [
+   "muscle",
+   "81239ab836c99fb6b71e1ae8d370c4611fd70b3a"
+  ],
+  "cars/stingrayengine": [
+   "muscle",
+   "c49a717a2a4bf4410d1c34f63dd8dc1745f268ee"
+  ],
+  "cars/stingrayroad.shp": [
+   "muscle",
+   "b55ce3bfe6fd7d8e69f46e8df691c2a607097d4b"
+  ],
+  "cars/vett.anim.shp": [
+   "supercars",
+   "6c0fb68c2d3798343b763ac78315aef5811dcbb3"
+  ],
+  "cars/vett.gas.p": [
+   "supercars",
+   "3729bb66ef7f3018c6cc8d56c6c3b19c38e0aaa0"
+  ],
+  "cars/vett.rear": [
+   "supercars",
+   "79b987d78f8dc95c387ff9643b6e775364eea639"
+  ],
+  "cars/vett.sideview.shp": [
+   "supercars",
+   "2dfc6be7ea9c6cd3a304c49ecefae2cf4024d4d5"
+  ],
+  "cars/vett.ss": [
+   "supercars",
+   "4f21f3cf6b7b416d58c316664b8db8dbc0a51fbb"
+  ],
+  "cars/vett.st.p": [
+   "supercars",
+   "597dfc45da75d569f43f6d6adead942ffc5cda25"
+  ],
+  "cars/vettdash": [
+   "supercars",
+   "64c7d3b32d4980aaff4e623771f470a7354fff61"
+  ],
+  "cars/vettdash.shp": [
+   "supercars",
+   "0de92f1869c22e5e007852bee0ed0f1bf6cf42cb"
+  ],
+  "cars/vettengine": [
+   "supercars",
+   "70c5d0c4c23ede7fd808f46233decd9ca2516d02"
+  ],
+  "cars/vettroad.shp": [
+   "supercars",
+   "55d40af58852510d4d7d2053252fcc8872b69cf9"
+  ],
+  "pics/bluestat": [
+   "game",
+   "dc0ccd57551a39345b1cfba51f37638ad8a6a642"
+  ],
+  "pics/dsititle.shp": [
+   "game",
+   "1b7d9376410de413996843e02eb6497b48bf5140"
+  ],
+  "pics/endgame.shp": [
+   "game",
+   "f782312fed928e418958088894f23e0fe480974a"
+  ],
+  "pics/gamedifficulty": [
+   "game",
+   "99b81e337735e9e92519f782808206de1b119d92"
+  ],
+  "pics/gamedifficulty.shp": [
+   "game",
+   "1ef60d8de159ade7e632d5d79b9fab0bf8870fe1"
+  ],
+  "pics/gameoptionscreen": [
+   "game",
+   "bca3b9a13232384e932660d6c1638be31929a0f1"
+  ],
+  "pics/road.shp": [
+   "game",
+   "842bc0be4941900ba69ceec1fbf84784d07c3770"
+  ],
+  "pics/title.shp": [
+   "game",
+   "72152a084abf9bc9470eaef5a479b0e13d3b3f6e"
+  ],
+  "pics/title2": [
+   "game",
+   "37a7b171807706eb374472552c491392e982b2fc"
+  ],
+  "scen/euro_icon": [
+   "european",
+   "9347aa6442604ee40c1ce37fe1d2e6693d4785e1"
+  ],
+  "scen/euro_mercedes.shp": [
+   "european",
+   "1aadd008eebba247a0df49ca96298f791f20db7b"
+  ],
+  "scen/euro_roaddata0": [
+   "european",
+   "fd904e5aedd2266522449c2301e4875d38e1a248"
+  ],
+  "scen/euro_roaddata1": [
+   "european",
+   "1ceee7b801c52d242118cd76e350481cea0c2216"
+  ],
+  "scen/euro_roaddata2": [
+   "european",
+   "0c8c779a378783ad23aa4643c238ea5cc47c215c"
+  ],
+  "scen/euro_roaddata3": [
+   "european",
+   "f61d8f9ea7f96b86071c58acd04183c2f08ae277"
+  ],
+  "scen/euro_roaddata4": [
+   "european",
+   "0db1a75b4b79891faac4de048d6356ec4d2606a4"
+  ],
+  "scen/euro_roaddata5": [
+   "european",
+   "13dd287cbf8c15df3996d9f4bef4326ca304f6d2"
+  ],
+  "scen/euro_scen0.shp": [
+   "european",
+   "684f9b932f540254f81f7c5caca3b3159ddfb8eb"
+  ],
+  "scen/euro_scen1.shp": [
+   "european",
+   "61169569189105f0574a614b1820785045a65fad"
+  ],
+  "scen/euro_scen2.shp": [
+   "european",
+   "2d87732be2163cbb1c445987b6a57f27b3aaf1e5"
+  ],
+  "scen/euro_scen3.shp": [
+   "european",
+   "6638b8d7963a2a7351ab30b1354186b4688279a9"
+  ],
+  "scen/euro_scen4.shp": [
+   "european",
+   "e883079a04867629d1cb9a310e8e14841347e814"
+  ],
+  "scen/euro_scen5.shp": [
+   "european",
+   "9efaef2e44b1934036532344471c728d73c8087d"
+  ],
+  "scen/euro_thunderbird.shp": [
+   "european",
+   "a069c377395550eb0659af1bde35e20e7436ce5f"
+  ],
+  "scen/euro_truck.shp": [
+   "european",
+   "8f5ce9dda0377795adf5b9a62d51eb52d4740f94"
+  ],
+  "scen/euro_van.shp": [
+   "european",
+   "b3fc8daf533f8e8013770eefb642598b836a816c"
+  ],
+  "scen/rock_caldesert.shp": [
+   "california",
+   "139069e0821291b31750ebc7a84bcc8db3f25a95"
+  ],
+  "scen/rock_frisco.shp": [
+   "california",
+   "745af3fc50761403778ebb3d0b8d81a9067b530b"
+  ],
+  "scen/rock_gasstation": [
+   "california",
+   "dfc20f4c460ed5e06108b622a411b3b804e96b3c"
+  ],
+  "scen/rock_gasstation.shp": [
+   "california",
+   "e4931960950829749eee176e66ba3f58738940ca"
+  ],
+  "scen/rock_icon": [
+   "california",
+   "5d3bb5da65d86a3723cd707f279e67fed54e175c"
+  ],
+  "scen/rock_mercedes.shp": [
+   "california",
+   "7cc75a38b39fc2e92269f0850af601c8ebfad174"
+  ],
+  "scen/rock_mystery.shp": [
+   "california",
+   "04bd174815db40ee2d0c9a87a9dc916485d5c589"
+  ],
+  "scen/rock_redwood.shp": [
+   "california",
+   "29bc33607c0d4434083973f6e9ca6931ab42b171"
+  ],
+  "scen/rock_roaddata0": [
+   "california",
+   "ececc62f655c2c5d2fe5b929b77641f06f176700"
+  ],
+  "scen/rock_roaddata1": [
+   "california",
+   "5dc3aec440165fe5df95c540809d79e7c09d4553"
+  ],
+  "scen/rock_roaddata2": [
+   "california",
+   "3ce4a7c08a29552b2aa77600913d6e96103a93cd"
+  ],
+  "scen/rock_roaddata3": [
+   "california",
+   "060fbeabbb92a6f84d3a5024efc012a41d1f73f0"
+  ],
+  "scen/rock_roaddata4": [
+   "california",
+   "82617a29d29e589cb814a48bf764ddf88c7f90d0"
+  ],
+  "scen/rock_roaddata5": [
+   "california",
+   "e9c1345a4634a578cb5b2300f507a0f9f24564e9"
+  ],
+  "scen/rock_roaddata6": [
+   "california",
+   "0ba0a6a2d58edc83195eb8d63e6bbb240241fdad"
+  ],
+  "scen/rock_southcal.shp": [
+   "california",
+   "15bb51d7cbc9e0f6c5f2a6c406886599f4b7ca79"
+  ],
+  "scen/rock_southcal1.shp": [
+   "california",
+   "09967d88fc0767634e0a1d825e6ad3bbab69bfb3"
+  ],
+  "scen/rock_thunderbird.shp": [
+   "california",
+   "0792ce6a89e2a0de00909d427f47242954045595"
+  ],
+  "scen/rock_truck.shp": [
+   "california",
+   "8f5ce9dda0377795adf5b9a62d51eb52d4740f94"
+  ],
+  "scen/rock_van.shp": [
+   "california",
+   "bcf610767a0ca47455279bdb76163919470c48a5"
+  ],
+  "scen/sc1_desertmountain.shp": [
+   "game",
+   "494c2c832607b168cfb513ba4326727f1cf3c54d"
+  ],
+  "scen/sc1_icon": [
+   "game",
+   "4268b58df5d31bc83b21b7f371b5ca4b94c54319"
+  ],
+  "scen/sc1_mercedes.shp": [
+   "game",
+   "7cc75a38b39fc2e92269f0850af601c8ebfad174"
+  ],
+  "scen/sc1_roaddata0": [
+   "game",
+   "697f78aa20d08d6bbe2ff2715b275e21ff2a3760"
+  ],
+  "scen/sc1_roaddata1": [
+   "game",
+   "b430d47f51b2798fff26072487aaee49f29a03b8"
+  ],
+  "scen/sc1_roaddata2": [
+   "game",
+   "ba91ca03ee94e12d992b62ae0cba4ad91541c4ad"
+  ],
+  "scen/sc1_roaddata3": [
+   "game",
+   "90a3bedf863a62ab59693bd7871673e629839fd2"
+  ],
+  "scen/sc1_roaddata4": [
+   "game",
+   "f4480a17e303cb786f012619093be8944357364e"
+  ],
+  "scen/sc1_roaddata5": [
+   "game",
+   "e559889a77412a14681e6a6da768724111ad11b3"
+  ],
+  "scen/sc1_thunderbird.shp": [
+   "game",
+   "0792ce6a89e2a0de00909d427f47242954045595"
+  ],
+  "scen/sc1_treesmountain.shp": [
+   "game",
+   "ef5dc151af6114f6cdc6e8451859657c0452683d"
+  ],
+  "scen/sc1_van.shp": [
+   "game",
+   "bcf610767a0ca47455279bdb76163919470c48a5"
+  ],
+  "sfx/accolade": [
+   "game",
+   "9ea5402673aacee133691673ffc478e0d365ae19"
+  ],
+  "sfx/bump": [
+   "game",
+   "6543c0be43e0067c943ba33b680533e2a9c8802c"
+  ],
+  "sfx/gameover": [
+   "game",
+   "77c45724bd81dc5cea1691331dbac99c7cc97092"
+  ],
+  "sfx/radar": [
+   "game",
+   "e23d499cb6d002ec3c433b770f063f008a6cf63c"
+  ],
+  "sfx/shortcrash": [
+   "game",
+   "22565f462348da130dcc618fcf3355ffd38d3cd6"
+  ],
+  "sfx/siren": [
+   "game",
+   "3f291c36898caa65623194abfcf074dee842ef0a"
+  ],
+  "sfx/squeal": [
+   "game",
+   "47ab927cd07f6ee0c346ec0c1e758c0500c9c1fa"
+  ],
+  "sfx/starter": [
+   "game",
+   "e1c66c932a3149aadee4526caca42cb5865cb27f"
+  ],
+  "sfx/test_drive_ii": [
+   "game",
+   "3a682d976a8c13de0df7e8e4799545c340cdd9d0"
+  ],
+  "sfx/the_duel": [
+   "game",
+   "8ab1e5056de3f4a6f662297830efe876da8b17cb"
+  ]
+ },
+ "good": {
+  "game": [
+   "Test Drive II - The Duel (1989)(Accolade)[a]",
+   "Test Drive II - The Duel (1989)(Accolade)[cr Black Monks]",
+   "Test Drive II - The Duel (1989)(Accolade)[cr BS1 - Cybertech - VF]",
+   "Test Drive II - The Duel (1989)(Accolade)[cr ESI]",
+   "Test Drive II - The Duel (1989)(Accolade)[cr ESI][h TFS]",
+   "Test Drive II - The Duel (1989)(Accolade)[cr Threat]"
+  ],
+  "california": [
+   "Test Drive II - The Duel - Scenery Disk - California Challenge (1989)(Accolade)[a highscores][data disk]",
+   "Test Drive II - The Duel - Scenery Disk - California Challenge (1989)(Accolade)[a2][data disk]",
+   "Test Drive II - The Duel - Scenery Disk - California Challenge (1989)(Accolade)[a][data disk]",
+   "Test Drive II - The Duel - Scenery Disk - California Challenge (1989)(Accolade)[data disk]",
+   "Test Drive II - The Duel - Scenery Disk - California Challenge (1989)(Accolade)[h2][data disk]",
+   "Test Drive II - The Duel - Scenery Disk - California Challenge (1989)(Accolade)[h][data disk]"
+  ],
+  "european": [
+   "Test Drive II - The Duel - Scenery Disk - European Challenge (1989)(Accolade)[a][data disk]",
+   "Test Drive II - The Duel - Scenery Disk - European Challenge (1989)(Accolade)[data disk]",
+   "Test Drive II - The Duel - Scenery Disk - European Challenge (1989)(Accolade)[h][data disk]"
+  ],
+  "supercars": [
+   "Test Drive II - The Duel - Car Disk - The Super Cars (1989)(Accolade)[a info][data disk]",
+   "Test Drive II - The Duel - Car Disk - The Super Cars (1989)(Accolade)[a2][data disk]",
+   "Test Drive II - The Duel - Car Disk - The Super Cars (1989)(Accolade)[a3][data disk]",
+   "Test Drive II - The Duel - Car Disk - The Super Cars (1989)(Accolade)[a4][data disk]",
+   "Test Drive II - The Duel - Car Disk - The Super Cars (1989)(Accolade)[a][data disk]",
+   "Test Drive II - The Duel - Car Disk - The Super Cars (1989)(Accolade)[b crc error][data disk]",
+   "Test Drive II - The Duel - Car Disk - The Super Cars (1989)(Accolade)[data disk]"
+  ],
+  "muscle": [
+   "Test Drive II - The Duel - Car Disk - The Muscle Cars (1989)(Accolade)[h2][data disk]",
+   "Test Drive II - The Duel - Car Disk - The Muscle Cars (1989)(Accolade)[h3][data disk]"
+  ]
+ }
+}

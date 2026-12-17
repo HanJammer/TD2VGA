@@ -1,0 +1,8 @@
+numpy
+scipy
+Pillow
+fastapi
+uvicorn
+pywebview
+httpx
+python-multipart

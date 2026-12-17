@@ -1,0 +1,13 @@
+# your game files and Amiga disk images (only the instructions are in the repository)
+game/*
+!game/README.txt
+amiga/*
+!amiga/README.txt
+# built game copy, portable package
+work/
+dist/
+python/
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/

@@ -1,0 +1,16 @@
+[project]
+name = "td2edit"
+version = "0.1"
+description = "Edytor tras, scenerii i aut do Test Drive II: The Duel (1989)"
+requires-python = ">=3.11"
+license = {text = "GPL-3.0-or-later"}
+readme = "README.md"
+dependencies = ["numpy", "scipy", "Pillow", "fastapi", "uvicorn", "pywebview", "httpx", "python-multipart"]
+
+[project.optional-dependencies]
+# testy łatki TD2VGA (emulator trybu rzeczywistego, disasembler)
+vga = ["unicorn>=2.1", "capstone>=5"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

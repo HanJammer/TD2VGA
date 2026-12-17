@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<!--
+  -----------------------------------------------------------------------
+  Test Drive 2: The Duel Editor, Han Jammer, Rusty Bits 2026
+  -----------------------------------------------------------------------
+-->
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<title>TD2 – podgląd etapu zza szyby</title>
+<style>
+  body { background: #1b1b1f; color: #ddd; font: 13px sans-serif; margin: 16px; }
+  label { margin-right: 10px; }
+  select, input, button { font: inherit; }
+  #view { margin-top: 10px; }
+  canvas { display: block; outline: 1px solid #333; }
+  canvas:focus { outline: 1px solid #6af; }
+  #info { margin-top: 6px; color: #999; }
+</style>
+</head>
+<body>
+<div>
+  <label>Sceneria <select id="scn"></select></label>
+  <label>Etap <select id="stage"></select></label>
+  <label>Auto <select id="car"></select></label>
+  <label>Jednostka <input id="unit" type="number" min="0" value="0" style="width:6em"></label>
+  <label><input id="random" type="checkbox" checked> losowa sceneria</label>
+  <button id="go" type="button">Pokaż</button>
+  <button id="dump" type="button" hidden>Zapisz klatkę</button>
+</div>
+<div id="view"><canvas id="cv"></canvas></div>
+<div id="info">↑/↓ – jednostka, PgUp/PgDn – ±20, ←/→ – pas, spacja – jazda (kliknij obraz, żeby dać mu fokus).</div>
+<script src="/static/preview.js"></script>
+<script>
+(async function () {
+  const $ = (id) => document.getElementById(id);
+  const q = new URLSearchParams(location.search);
+  const cat = await (await fetch('/api/preview-demo/catalog')).json();
+  for (const s of cat.sceneries) $('scn').append(new Option(s.code + ' – ' + s.name, s.code));
+  for (const c of cat.cars) $('car').append(new Option(c.code + ' – ' + c.name, c.code));
+  $('dump').hidden = !cat.dump;
+  const fillStages = () => {
+    const s = cat.sceneries.find((x) => x.code === $('scn').value);
+    $('stage').innerHTML = '';
+    for (let k = 0; k < s.stages; k++) $('stage').append(new Option(String(k), String(k)));
+  };
+  $('scn').onchange = fillStages;
+  if (q.get('scenery')) $('scn').value = q.get('scenery');
+  fillStages();
+  if (q.get('stage')) $('stage').value = q.get('stage');
+  if (q.get('car')) $('car').value = q.get('car');
+  if (q.get('unit')) $('unit').value = q.get('unit');
+  if (q.get('random') === '0') $('random').checked = false;
+
+  async function show() {
+    const url = '/api/scenery/' + encodeURIComponent($('scn').value) + '/stage/' + $('stage').value
+      + '/preview-assets?png=0&car=' + encodeURIComponent($('car').value);
+    const inst = await TD2Preview.mount($('cv'), null, url, {
+      unit: +$('unit').value, randomScenery: $('random').checked, scale: 3,
+      onUnit: (u) => { $('unit').value = u; },
+    });
+    $('cv').focus();
+    window.preview = inst;
+    return inst;
+  }
+  // zapis klatki (serwer z --dump-dir): window.dumpFrame('nazwa.png')
+  window.dumpFrame = async (name) => {
+    const blob = await window.preview.toBlob();
+    const r = await fetch('/api/dump/' + encodeURIComponent(name), { method: 'POST', body: blob });
+    return r.json();
+  };
+  window.showPreview = show;
+  $('go').onclick = show;
+  $('dump').onclick = () => window.dumpFrame($('scn').value + $('stage').value + '_' + window.preview.getUnit() + '.png');
+  await show();
+})();
+</script>
+</body>
+</html>

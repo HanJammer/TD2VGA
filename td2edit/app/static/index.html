@@ -1,0 +1,57 @@
+<!doctype html>
+<!--
+  -----------------------------------------------------------------------
+  Test Drive 2: The Duel Editor, Han Jammer, Rusty Bits 2026
+  -----------------------------------------------------------------------
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TD2 Editor</title>
+<link rel="stylesheet" href="/static/css/style.css">
+<link rel="icon" href="data:,">
+</head>
+<body>
+<header id="topbar">
+  <div class="brand" data-i18n-title="app.brandTitle">
+    <span class="brand-stripes"><i></i><i></i><i></i></span>
+    <span class="brand-td">TEST DRIVE II</span>
+    <span class="brand-sub" data-i18n="app.brandSub"></span>
+  </div>
+  <nav id="tabs">
+    <button data-tab="project" class="active" data-i18n="tab.project"></button>
+    <button data-tab="stage" data-i18n="tab.stage"></button>
+    <button data-tab="car" data-i18n="tab.car"></button>
+    <button data-tab="gfx" data-i18n="tab.gfx"></button>
+    <button data-tab="packs" data-i18n="tab.packs"></button>
+    <button data-tab="sound" data-i18n="tab.sound"></button>
+  </nav>
+  <div id="projbar">
+    <span id="projpath" class="mono"></span>
+    <span id="projbadge" class="badge"></span>
+  </div>
+  <div id="langsw" data-i18n-title="app.langTitle">
+    <button data-lang="pl">PL</button><button data-lang="en">EN</button>
+  </div>
+</header>
+
+<div id="origwarn" class="banner warn hidden">
+  <b data-i18n="app.origTitle"></b> <span data-i18n="app.origText"></span>
+  <button id="ow-copy" class="btn small" data-i18n="project.createCopy"></button>
+</div>
+
+<main>
+  <section id="tab-project" class="tab active"></section>
+  <section id="tab-stage" class="tab"></section>
+  <section id="tab-car" class="tab"></section>
+  <section id="tab-gfx" class="tab"></section>
+  <section id="tab-packs" class="tab"></section>
+  <section id="tab-sound" class="tab"></section>
+</main>
+
+<div id="toasts"></div>
+<div id="modal-root"></div>
+<script type="module" src="/static/js/main.js"></script>
+</body>
+</html>
